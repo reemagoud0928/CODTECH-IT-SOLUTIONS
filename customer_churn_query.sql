@@ -1,0 +1,14 @@
+select * from customer_churn_analysis;
+select count(*) as total_customers from customer_churn_analysis;
+select count(*) as churn_customers from customer_churn_analysis where churn="Yes";
+select count(*) as active_customers from customer_churn_analysis where churn="No";
+select gender, count(*) as total_customers from customer_churn_analysis group by gender;
+select avg(MonthlyCharges) as avg_charges from customer_churn_analysis;
+select max(MonthlyCharges) as highest_MonthlyCharges from customer_churn_analysis;
+select min(MonthlyCharges) as lowest_MonthlyCharges from customer_churn_analysis;
+select contract,count(*) as customer_contract from customer_churn_analysis group by Contract;
+select InternetService,count(*) from customer_churn_analysis group by InternetService;
+select * from customer_churn_analysis where MonthlyCharges >70;
+select count(*) from customer_churn_analysis where MonthlyCharges >70;
+select * from customer_churn_analysis where tenure>12;
+select count(*) from customer_churn_analysis where tenure>12;
